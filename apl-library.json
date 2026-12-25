@@ -1,0 +1,20 @@
+{
+  "name": "awscli",
+  "package": "awscli",
+  "version": "1.0.0",
+  "title": "مكتبة awscli للغة APL",
+  "description": "مكتبة awscli للغة APL. كلمات عربية للغة APL تلف حزمة awscli.",
+  "entry": "awscli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awscli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awscli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awscli"
+}
